@@ -1,8 +1,8 @@
 # Part I - Multiple Choice Answers (letters only)
 
 answers = [
-    "a",           # Q1
-    "b",           # Q2
+    "a, c",           # Q1
+    "a, b",           # Q2
     "a, c, d",     # Q3
     "b",           # Q4
     "e",           # Q5
