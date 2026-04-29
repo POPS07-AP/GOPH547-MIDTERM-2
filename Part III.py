@@ -1,3 +1,4 @@
+#Please install the sympy package before running my code
 import sympy as sp
 import numpy as np
 
